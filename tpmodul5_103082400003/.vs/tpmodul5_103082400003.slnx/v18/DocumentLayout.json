@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\ASUS\\OneDrive - Telkom University\\Documents\\Kuliah Semester 4\\Konstruksi Perangkat Lunak\\Praktikum\\Code\\Pendahuluan\\Week5\\tpmodul5_103082400003\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A9E38DA5-4C77-497D-5568-A38B7A747181}|tpmodul5_103082400003\\tpmodul5_103082400003.csproj|c:\\users\\asus\\onedrive - telkom university\\documents\\kuliah semester 4\\konstruksi perangkat lunak\\praktikum\\code\\pendahuluan\\week5\\tpmodul5_103082400003\\tpmodul5_103082400003\\halogeneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A9E38DA5-4C77-497D-5568-A38B7A747181}|tpmodul5_103082400003\\tpmodul5_103082400003.csproj|solutionrelative:tpmodul5_103082400003\\halogeneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A9E38DA5-4C77-497D-5568-A38B7A747181}|tpmodul5_103082400003\\tpmodul5_103082400003.csproj|c:\\users\\asus\\onedrive - telkom university\\documents\\kuliah semester 4\\konstruksi perangkat lunak\\praktikum\\code\\pendahuluan\\week5\\tpmodul5_103082400003\\tpmodul5_103082400003\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A9E38DA5-4C77-497D-5568-A38B7A747181}|tpmodul5_103082400003\\tpmodul5_103082400003.csproj|solutionrelative:tpmodul5_103082400003\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9E38DA5-4C77-497D-5568-A38B7A747181}|tpmodul5_103082400003\\tpmodul5_103082400003.csproj|c:\\users\\asus\\onedrive - telkom university\\documents\\kuliah semester 4\\konstruksi perangkat lunak\\praktikum\\code\\pendahuluan\\week5\\tpmodul5_103082400003\\tpmodul5_103082400003\\halogeneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9E38DA5-4C77-497D-5568-A38B7A747181}|tpmodul5_103082400003\\tpmodul5_103082400003.csproj|solutionrelative:tpmodul5_103082400003\\halogeneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,11 +18,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "HaloGeneric.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\OneDrive - Telkom University\\Documents\\Kuliah Semester 4\\Konstruksi Perangkat Lunak\\Praktikum\\Code\\Pendahuluan\\Week5\\tpmodul5_103082400003\\tpmodul5_103082400003\\HaloGeneric.cs",
               "RelativeDocumentMoniker": "tpmodul5_103082400003\\HaloGeneric.cs",
@@ -35,7 +35,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\OneDrive - Telkom University\\Documents\\Kuliah Semester 4\\Konstruksi Perangkat Lunak\\Praktikum\\Code\\Pendahuluan\\Week5\\tpmodul5_103082400003\\tpmodul5_103082400003\\Program.cs",
               "RelativeDocumentMoniker": "tpmodul5_103082400003\\Program.cs",
